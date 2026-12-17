@@ -17,7 +17,7 @@ We trained and compared 4 regression models on a dataset of 8,248 used car listi
 
 ## Files
 
-- `data/raw/` — Original dataset (8,248 rows)
+- `data/raw/` — Link to the original dataset (8,248 rows, hosted on Kaggle)
 - `data/processed/` — Cleaned dataset (5,418 rows)
 - `notebooks/` — The full project notebook (cleaning + modeling)
 
@@ -31,6 +31,8 @@ We trained and compared 4 regression models on a dataset of 8,248 used car listi
 
 - Mohamed Ahmed Mohamed (Abdallah) — @mohamedahmed-DS
 - Milad Ashraf Khalaf Mekhail
+
+**My part:** I set up the repository, wrote this README, and worked through the data cleaning and the model comparison in the notebook.
 
 ## Tech Stack
 
